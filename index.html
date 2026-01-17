@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Affirmations - Bible Verses & Daily Motivation</title>
+    <meta name="description" content="Start each day grounded in faith with Daily Affirmations. Bible verses and motivational quotes for morning, afternoon, and evening.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            color: #333;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 60px 20px;
+            color: white;
+        }
+
+        .app-icon {
+            width: 120px;
+            height: 120px;
+            background: white;
+            border-radius: 28px;
+            margin: 0 auto 30px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 48px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+
+        .tagline {
+            font-size: 1.25rem;
+            opacity: 0.9;
+            margin-bottom: 30px;
+        }
+
+        .app-store-badge {
+            display: inline-block;
+            transition: transform 0.2s;
+        }
+
+        .app-store-badge:hover {
+            transform: scale(1.05);
+        }
+
+        .app-store-badge img {
+            height: 50px;
+        }
+
+        .features {
+            background: white;
+            border-radius: 24px;
+            padding: 50px 40px;
+            margin: 40px 0;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+        }
+
+        .features h2 {
+            text-align: center;
+            font-size: 1.75rem;
+            margin-bottom: 40px;
+            color: #1a1a2e;
+        }
+
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 30px;
+        }
+
+        .feature {
+            text-align: center;
+            padding: 20px;
+        }
+
+        .feature-icon {
+            font-size: 40px;
+            margin-bottom: 15px;
+        }
+
+        .feature h3 {
+            font-size: 1.1rem;
+            margin-bottom: 10px;
+            color: #1a1a2e;
+        }
+
+        .feature p {
+            color: #666;
+            line-height: 1.6;
+            font-size: 0.95rem;
+        }
+
+        .description {
+            background: white;
+            border-radius: 24px;
+            padding: 50px 40px;
+            margin: 40px 0;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+        }
+
+        .description h2 {
+            font-size: 1.75rem;
+            margin-bottom: 20px;
+            color: #1a1a2e;
+        }
+
+        .description p {
+            color: #555;
+            line-height: 1.8;
+            margin-bottom: 15px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px 20px;
+            color: white;
+        }
+
+        footer a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            opacity: 0.9;
+        }
+
+        footer a:hover {
+            opacity: 1;
+            text-decoration: underline;
+        }
+
+        .footer-links {
+            margin-bottom: 20px;
+        }
+
+        .copyright {
+            opacity: 0.7;
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 600px) {
+            h1 {
+                font-size: 2rem;
+            }
+
+            .features, .description {
+                padding: 30px 25px;
+            }
+
+            .feature-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header class="hero">
+            <div class="app-icon">✝️</div>
+            <h1>Daily Affirmations</h1>
+            <p class="tagline">Bible Verses & Daily Motivation</p>
+            <a href="https://apps.apple.com/app/id6757937929" class="app-store-badge">
+                <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store">
+            </a>
+        </header>
+
+        <section class="features">
+            <h2>Inspiration for Every Moment</h2>
+            <div class="feature-grid">
+                <div class="feature">
+                    <div class="feature-icon">🌅</div>
+                    <h3>Morning</h3>
+                    <p>Start your day with energizing scripture and positive affirmations</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">☀️</div>
+                    <h3>Afternoon</h3>
+                    <p>Stay focused and motivated through the middle of your day</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">🌙</div>
+                    <h3>Evening</h3>
+                    <p>Find peace and reflection with calming verses before rest</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="description">
+            <h2>About the App</h2>
+            <p>Daily Affirmations is your personal source of Bible verses and motivational quotes, thoughtfully organized by time of day.</p>
+            <p>Whether you're deepening your faith, building a gratitude practice, or simply need daily encouragement, Daily Affirmations meets you where you are with a clean, distraction-free experience.</p>
+            <p>Take a moment. Breathe. Be inspired.</p>
+        </section>
+
+        <footer>
+            <div class="footer-links">
+                <a href="privacy.html">Privacy Policy</a>
+                <a href="support.html">Support</a>
+            </div>
+            <p class="copyright">&copy; 2025 Daily Affirmations. All rights reserved.</p>
+        </footer>
+    </div>
+</body>
+</html>
